@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reconciliation Report</title>
+<style>
+  body { font-family: 'Segoe UI', Arial, sans-serif; max-width: 1200px; margin: 0 auto; padding: 30px; color: #1a1a1a; }
+  h1 { font-size: 22px; font-weight: 800; color: #0f172a; margin-bottom: 4px; }
+  .sub { color: #64748b; font-size: 13px; margin-bottom: 24px; }
+  .summary { display: flex; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
+  .stat { padding: 14px 20px; border-radius: 8px; min-width: 140px; }
+  .stat-label { font-size: 11px; text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .stat-value { font-size: 24px; font-weight: 800; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #f1f5f9; padding: 10px 12px; text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; color: #64748b; border-bottom: 2px solid #e2e8f0; }
+  td { padding: 9px 12px; border-bottom: 1px solid #f1f5f9; }
+  .footer { margin-top: 24px; font-size: 12px; color: #94a3b8; }
+</style>
+</head>
+<body>
+<h1>Purchase Order Reconciliation Report</h1>
+<div class="sub">Generated 13 April 2026 at 22:36 &nbsp;·&nbsp; Built by <a href="https://phillipatkins.co.uk">Phil Atkins</a></div>
+
+<div class="summary">
+  <div class="stat" style="background:#f0fdf4">
+    <div class="stat-label" style="color:#166534">Matched</div>
+    <div class="stat-value" style="color:#166534">16</div>
+  </div>
+  <div class="stat" style="background:#fffbeb">
+    <div class="stat-label" style="color:#854d0e">Variances</div>
+    <div class="stat-value" style="color:#854d0e">2</div>
+  </div>
+  <div class="stat" style="background:#fef2f2">
+    <div class="stat-label" style="color:#991b1b">Orphan Invoices</div>
+    <div class="stat-value" style="color:#991b1b">1</div>
+  </div>
+  <div class="stat" style="background:#eff6ff">
+    <div class="stat-label" style="color:#1e3a5f">Unmatched POs</div>
+    <div class="stat-value" style="color:#1e3a5f">3</div>
+  </div>
+  <div class="stat" style="background:#fffbeb">
+    <div class="stat-label" style="color:#854d0e">Unexplained Variance</div>
+    <div class="stat-value" style="color:#854d0e">£360.00</div>
+  </div>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Status</th><th>Invoice #</th><th>PO #</th><th>Supplier</th>
+      <th>Description</th><th>PO Amount</th><th>Invoice Amount</th><th>Variance</th>
+    </tr>
+  </thead>
+  <tbody>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1001</td>
+          <td>PO-001</td>
+          <td>Acme Supplies</td>
+          <td>Steel brackets x100</td>
+          <td style="text-align:right;font-family:monospace">£1,200.00</td>
+          <td style="text-align:right;font-family:monospace">£1,200.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1002</td>
+          <td>PO-002</td>
+          <td>BuildRight Ltd</td>
+          <td>Timber boards x50</td>
+          <td style="text-align:right;font-family:monospace">£850.00</td>
+          <td style="text-align:right;font-family:monospace">£850.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1003</td>
+          <td>PO-003</td>
+          <td>TechParts Co</td>
+          <td>Circuit boards x20</td>
+          <td style="text-align:right;font-family:monospace">£3,400.00</td>
+          <td style="text-align:right;font-family:monospace">£3,400.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1004</td>
+          <td>PO-004</td>
+          <td>Metro Materials</td>
+          <td>Copper pipe x30m</td>
+          <td style="text-align:right;font-family:monospace">£620.00</td>
+          <td style="text-align:right;font-family:monospace">£620.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1005</td>
+          <td>PO-005</td>
+          <td>Swift Logistics</td>
+          <td>Delivery service March</td>
+          <td style="text-align:right;font-family:monospace">£480.00</td>
+          <td style="text-align:right;font-family:monospace">£480.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1006</td>
+          <td>PO-006</td>
+          <td>Greenfield Components</td>
+          <td>Gaskets x200</td>
+          <td style="text-align:right;font-family:monospace">£290.00</td>
+          <td style="text-align:right;font-family:monospace">£290.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1007</td>
+          <td>PO-007</td>
+          <td>Acme Supplies</td>
+          <td>Bolts and fixings x500</td>
+          <td style="text-align:right;font-family:monospace">£175.00</td>
+          <td style="text-align:right;font-family:monospace">£175.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1008</td>
+          <td>PO-008</td>
+          <td>BuildRight Ltd</td>
+          <td>Plywood sheets x12</td>
+          <td style="text-align:right;font-family:monospace">£560.00</td>
+          <td style="text-align:right;font-family:monospace">£560.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1009</td>
+          <td>PO-009</td>
+          <td>TechParts Co</td>
+          <td>Resistor pack x1000</td>
+          <td style="text-align:right;font-family:monospace">£145.00</td>
+          <td style="text-align:right;font-family:monospace">£145.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1010</td>
+          <td>PO-010</td>
+          <td>Metro Materials</td>
+          <td>Aluminium sheet x5</td>
+          <td style="text-align:right;font-family:monospace">£780.00</td>
+          <td style="text-align:right;font-family:monospace">£780.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1011</td>
+          <td>PO-011</td>
+          <td>Swift Logistics</td>
+          <td>Express delivery x3</td>
+          <td style="text-align:right;font-family:monospace">£210.00</td>
+          <td style="text-align:right;font-family:monospace">£210.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1012</td>
+          <td>PO-012</td>
+          <td>Greenfield Components</td>
+          <td>O-rings x500</td>
+          <td style="text-align:right;font-family:monospace">£95.00</td>
+          <td style="text-align:right;font-family:monospace">£95.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1013</td>
+          <td>PO-013</td>
+          <td>Acme Supplies</td>
+          <td>Welding rods x50</td>
+          <td style="text-align:right;font-family:monospace">£340.00</td>
+          <td style="text-align:right;font-family:monospace">£340.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1014</td>
+          <td>PO-014</td>
+          <td>BuildRight Ltd</td>
+          <td>Insulation rolls x8</td>
+          <td style="text-align:right;font-family:monospace">£430.00</td>
+          <td style="text-align:right;font-family:monospace">£430.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">MATCHED</span></td>
+          <td>INV-1015</td>
+          <td>PO-015</td>
+          <td>TechParts Co</td>
+          <td>Capacitors x200</td>
+          <td style="text-align:right;font-family:monospace">£220.00</td>
+          <td style="text-align:right;font-family:monospace">£220.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#fffbeb">
+          <td><span style="background:#854d0e;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">VARIANCE</span></td>
+          <td>INV-1016</td>
+          <td>PO-016</td>
+          <td>Metro Materials</td>
+          <td>Stainless rod x10m</td>
+          <td style="text-align:right;font-family:monospace">£890.00</td>
+          <td style="text-align:right;font-family:monospace">£1,100.00</td>
+          <td style="text-align:right">23.6%</td>
+        </tr>
+        <tr style="background:#fffbeb">
+          <td><span style="background:#854d0e;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">VARIANCE</span></td>
+          <td>INV-1017</td>
+          <td>PO-017</td>
+          <td>Swift Logistics</td>
+          <td>Pallet delivery x2</td>
+          <td style="text-align:right;font-family:monospace">£320.00</td>
+          <td style="text-align:right;font-family:monospace">£470.00</td>
+          <td style="text-align:right">46.9%</td>
+        </tr>
+        <tr style="background:#f0fdf4">
+          <td><span style="background:#166534;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">DUPLICATE ⚠</span></td>
+          <td>INV-1018</td>
+          <td>PO-007</td>
+          <td>Acme Supplies</td>
+          <td>Bolts and fixings x500</td>
+          <td style="text-align:right;font-family:monospace">£175.00</td>
+          <td style="text-align:right;font-family:monospace">£175.00</td>
+          <td style="text-align:right">0.0%</td>
+        </tr>
+        <tr style="background:#fef2f2">
+          <td><span style="background:#991b1b;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">UNKNOWN SUPPLIER ⚠</span></td>
+          <td>INV-1019</td>
+          <td>—</td>
+          <td>Unknown Supplier Ltd</td>
+          <td>General services March</td>
+          <td style="text-align:right;font-family:monospace">—</td>
+          <td style="text-align:right;font-family:monospace">£185.00</td>
+          <td style="text-align:right">—</td>
+        </tr>
+        <tr style="background:#eff6ff">
+          <td><span style="background:#1e3a5f;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">UNMATCHED_PO</span></td>
+          <td>—</td>
+          <td>PO-018</td>
+          <td>Greenfield Components</td>
+          <td>Seals x100</td>
+          <td style="text-align:right;font-family:monospace">£155.00</td>
+          <td style="text-align:right;font-family:monospace">—</td>
+          <td style="text-align:right">—</td>
+        </tr>
+        <tr style="background:#eff6ff">
+          <td><span style="background:#1e3a5f;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">UNMATCHED_PO</span></td>
+          <td>—</td>
+          <td>PO-019</td>
+          <td>Acme Supplies</td>
+          <td>Safety equipment x10</td>
+          <td style="text-align:right;font-family:monospace">£675.00</td>
+          <td style="text-align:right;font-family:monospace">—</td>
+          <td style="text-align:right">—</td>
+        </tr>
+        <tr style="background:#eff6ff">
+          <td><span style="background:#1e3a5f;color:white;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">UNMATCHED_PO</span></td>
+          <td>—</td>
+          <td>PO-020</td>
+          <td>BuildRight Ltd</td>
+          <td>Concrete mix x20 bags</td>
+          <td style="text-align:right;font-family:monospace">£380.00</td>
+          <td style="text-align:right;font-family:monospace">—</td>
+          <td style="text-align:right">—</td>
+        </tr></tbody>
+</table>
+
+<div class="footer">phillipatkins.co.uk</div>
+</body>
+</html>

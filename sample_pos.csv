@@ -1,0 +1,21 @@
+po_number,supplier,description,amount,date,status
+PO-001,Acme Supplies,Steel brackets x100,1200.00,2026-03-01,open
+PO-002,BuildRight Ltd,Timber boards x50,850.00,2026-03-02,open
+PO-003,TechParts Co,Circuit boards x20,3400.00,2026-03-03,open
+PO-004,Metro Materials,Copper pipe x30m,620.00,2026-03-04,open
+PO-005,Swift Logistics,Delivery service March,480.00,2026-03-05,open
+PO-006,Greenfield Components,Gaskets x200,290.00,2026-03-06,open
+PO-007,Acme Supplies,Bolts and fixings x500,175.00,2026-03-07,open
+PO-008,BuildRight Ltd,Plywood sheets x12,560.00,2026-03-08,open
+PO-009,TechParts Co,Resistor pack x1000,145.00,2026-03-09,open
+PO-010,Metro Materials,Aluminium sheet x5,780.00,2026-03-10,open
+PO-011,Swift Logistics,Express delivery x3,210.00,2026-03-11,open
+PO-012,Greenfield Components,O-rings x500,95.00,2026-03-12,open
+PO-013,Acme Supplies,Welding rods x50,340.00,2026-03-13,open
+PO-014,BuildRight Ltd,Insulation rolls x8,430.00,2026-03-14,open
+PO-015,TechParts Co,Capacitors x200,220.00,2026-03-15,open
+PO-016,Metro Materials,Stainless rod x10m,890.00,2026-03-16,open
+PO-017,Swift Logistics,Pallet delivery x2,320.00,2026-03-17,open
+PO-018,Greenfield Components,Seals x100,155.00,2026-03-18,open
+PO-019,Acme Supplies,Safety equipment x10,675.00,2026-03-19,open
+PO-020,BuildRight Ltd,Concrete mix x20 bags,380.00,2026-03-20,open

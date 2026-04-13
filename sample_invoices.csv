@@ -1,0 +1,20 @@
+invoice_number,po_number,supplier,description,amount,date
+INV-1001,PO-001,Acme Supplies,Steel brackets x100,1200.00,2026-03-05
+INV-1002,PO-002,BuildRight Ltd,Timber boards x50,850.00,2026-03-06
+INV-1003,PO-003,TechParts Co,Circuit boards x20,3400.00,2026-03-07
+INV-1004,PO-004,Metro Materials,Copper pipe x30m,620.00,2026-03-08
+INV-1005,PO-005,Swift Logistics,Delivery service March,480.00,2026-03-09
+INV-1006,PO-006,Greenfield Components,Gaskets x200,290.00,2026-03-10
+INV-1007,PO-007,Acme Supplies,Bolts and fixings x500,175.00,2026-03-11
+INV-1008,PO-008,BuildRight Ltd,Plywood sheets x12,560.00,2026-03-12
+INV-1009,PO-009,TechParts Co,Resistor pack x1000,145.00,2026-03-13
+INV-1010,PO-010,Metro Materials,Aluminium sheet x5,780.00,2026-03-14
+INV-1011,PO-011,Swift Logistics,Express delivery x3,210.00,2026-03-15
+INV-1012,PO-012,Greenfield Components,O-rings x500,95.00,2026-03-16
+INV-1013,PO-013,Acme Supplies,Welding rods x50,340.00,2026-03-17
+INV-1014,PO-014,BuildRight Ltd,Insulation rolls x8,430.00,2026-03-18
+INV-1015,PO-015,TechParts Co,Capacitors x200,220.00,2026-03-19
+INV-1016,PO-016,Metro Materials,Stainless rod x10m,1100.00,2026-03-20
+INV-1017,PO-017,Swift Logistics,Pallet delivery x2,470.00,2026-03-21
+INV-1018,PO-007,Acme Supplies,Bolts and fixings x500,175.00,2026-03-28
+INV-1019,,Unknown Supplier Ltd,General services March,185.00,2026-03-29
